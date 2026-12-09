@@ -1,3 +1,6 @@
 node_modules/
 ripple.html
 *.rl.wal
+video/node_modules/
+video/out/
+video/stills/

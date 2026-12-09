@@ -1,0 +1,9 @@
+[
+ {"id":"hook","start":0,"window":8,"text":"Coding agents edit one file at a time. The git history already knows what else has to change with it."},
+ {"id":"problem","start":8,"window":13,"text":"In fastify, lib route dot js has changed one hundred and fifty times. Forty percent of those changes were followed by a bug fix. It shares seventeen commits with a file an agent would never open."},
+ {"id":"graph","start":21,"window":17,"text":"Ripple loads that history into a Relate graph. Commits touch files. Fix commits repair earlier commits. The whole graph is one six megabyte file that opens inside the process, with no server."},
+ {"id":"arch","start":38,"window":12,"text":"Ingest writes the history in one transaction. After that, the same graph answers the agent's briefing and the held out evaluation."},
+ {"id":"terminal","start":50,"window":16,"text":"Before an edit, the agent runs one command. It gets the files that usually change with this one, the tests to run, the commits that prove it, and a warning when the file is fragile."},
+ {"id":"proof","start":66,"window":16,"text":"We tested it on history it had not seen. For three hundred fifty nine newer commits, Ripple found the right file in its top five more often than any baseline. The issue link hop did not help here, and we say so."},
+ {"id":"outro","start":82,"window":8,"text":"Ripple. Ask the history before you edit. One file, no server, no A P I key."}
+]

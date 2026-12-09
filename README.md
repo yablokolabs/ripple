@@ -23,6 +23,8 @@ The demo graph is the full history of [fastify/fastify](https://github.com/fasti
 
 Relate runs inside the Node process through `@relate/relate`. There is no server and no API key. Writes use one transaction with `MERGE`, so re-running `ingest` changes nothing.
 
+![Ripple architecture: git history is ingested into a single-file Relate graph; Cypher traversals produce a JSON briefing for a coding agent and a held-out evaluation](docs/architecture.png)
+
 ## Setup and run
 
 Node 18 or later. No build step is needed; `dist/ripple.mjs` is committed.
@@ -113,3 +115,7 @@ src/cli.ts       ripple ingest | brief | stats | eval | explore
 - One writer per store (Relate's rule). `brief`, `stats`, `eval` and `explore` open it read-only.
 - Renames are followed in git history; files deleted before HEAD are kept but not suggested.
 - Commits touching more than 40 files are ignored as coupling evidence.
+
+## Demo video
+
+The 90-second walkthrough is built with Remotion from `video/` (`cd video && bun install && bunx remotion render Video out/ripple.mp4`). `video/scripts/arch-still.mjs` regenerates `docs/architecture.png`.
