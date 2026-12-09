@@ -119,3 +119,5 @@ src/cli.ts       ripple ingest | brief | stats | eval | explore
 ## Demo video
 
 The 90-second walkthrough is built with Remotion from `video/` (`cd video && bun install && bunx remotion render Video out/ripple.mp4`). `video/scripts/arch-still.mjs` regenerates `docs/architecture.png`.
+
+Music: "Poupi's Theme" by Komiku, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Komiku_-_02_-_Poupis_Theme.ogg).
